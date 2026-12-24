@@ -1,0 +1,2 @@
+RIDDLE: I have a heart that never beats, a face that never smiles, and I can end your life with a single turn. What am I?
+ANSWER: A pocket watch, because its inner workings mirror a heartbeat and its control stem dictates the flow of time.

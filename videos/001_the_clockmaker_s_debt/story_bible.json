@@ -1,0 +1,130 @@
+{
+  "style": "Warmed-toned digital picture book illustration with textured painterly brushstrokes, soft glowing candle lighting, and a cozy, mysterious mood.",
+  "characters": {
+    "old_man_vance": {
+      "role": "clockmaker of the valley",
+      "voice": "old_man",
+      "look": "age 70, wrinkled face with a long white beard, thick gray eyebrows, wire-rimmed spectacles perched on his nose, wearing a worn leather vest over a linen shirt, stained with oil, carrying silver pocket watch tweezers."
+    },
+    "narrator": {
+      "role": "storyteller by the fire",
+      "voice": "old_man",
+      "look": "age 75, warm smiling face with deep laugh lines, long white hair and beard, wearing a heavy knit wool cardigan over a checkered shirt, holding a large leather-bound book."
+    },
+    "children": {
+      "role": "listeners by the fire",
+      "voice": "children",
+      "look": "ages 6 to 10, a small group of boys and girls with wide curious eyes, messy hair, wearing woolen nightshirts and jumpers in muted earthy tones, sitting closely together on wooden stools."
+    },
+    "mrs_gable": {
+      "role": "villager frozen by the water pump",
+      "voice": "old_woman",
+      "look": "age 65, stern lined face, gray hair tied in a tight bun, wearing a modest patterned apron over a dark woolen dress, holding a wooden bucket tipped sideways."
+    },
+    "hooded_stranger": {
+      "role": "mysterious keeper of the shadow",
+      "voice": "old_man",
+      "look": "face completely hidden beneath a deep cowl of dark wool, wearing a heavy dark gray hooded cloak, detail: pale hands concealed within wide cloak sleeves."
+    },
+    "timmy": {
+      "role": "frozen village boy",
+      "voice": "boy",
+      "look": "age 8, round face with freckles, short messy brown hair, wearing a knitted blue sweater and dark trousers, detail: one hand reaching forward toward a fallen red apple."
+    }
+  },
+  "backgrounds": {
+    "storyteller_alcove": {
+      "look": "A cozy indoor corner by a stone fireplace at night, warm flickering orange firelight, deep shadow tones, furnished with low wooden stools, a braided rug, and a tall bookshelf filled with old books."
+    },
+    "vance_clock_tower": {
+      "look": "A dusty cluttered attic workshop at night, dim amber lamplight casting long shadows, dark wooden walls, filled with shelves of ticking clocks, gears, hanging pendulums, and a heavy wooden workbench covered in tools."
+    },
+    "village_street": {
+      "look": "A quiet cobblestone village street at night, dim moonlight casting pale blue light, muted earthy stone-walled cottages, featuring a wooden water pump with a single suspended drop of water, frozen in time."
+    },
+    "stone_bridge": {
+      "look": "A low ancient stone bridge at the edge of the village at night, illuminated by dim moonlight, moss-grown stone railings, a dark still river underneath, featuring a low stone wall."
+    },
+    "village_bakery": {
+      "look": "A rustic village bakery exterior at night, dim moonlight casting soft blue highlights on whitewashed stone walls, a wooden pretzel sign above a frosted window, featuring a wooden stoop and a dropped red apple on the cobblestone ground."
+    },
+    "village_square": {
+      "look": "An open cobblestone town square at dawn, warm morning sunlight breaking through mist, surrounded by whitewashed stone cottages, featuring a central stone well and blooming window boxes."
+    }
+  },
+  "parts": [
+    {
+      "part": 1,
+      "characters": [
+        "narrator",
+        "children",
+        "old_man_vance"
+      ],
+      "backgrounds": [
+        "storyteller_alcove",
+        "vance_clock_tower"
+      ]
+    },
+    {
+      "part": 2,
+      "characters": [
+        "old_man_vance",
+        "mrs_gable"
+      ],
+      "backgrounds": [
+        "vance_clock_tower",
+        "village_street"
+      ]
+    },
+    {
+      "part": 3,
+      "characters": [
+        "old_man_vance",
+        "hooded_stranger"
+      ],
+      "backgrounds": [
+        "village_street",
+        "stone_bridge"
+      ]
+    },
+    {
+      "part": 4,
+      "characters": [
+        "narrator",
+        "children",
+        "old_man_vance",
+        "timmy"
+      ],
+      "backgrounds": [
+        "storyteller_alcove",
+        "vance_clock_tower",
+        "village_bakery"
+      ]
+    },
+    {
+      "part": 5,
+      "characters": [
+        "old_man_vance",
+        "mrs_gable",
+        "children",
+        "narrator"
+      ],
+      "backgrounds": [
+        "stone_bridge",
+        "village_street",
+        "village_square",
+        "storyteller_alcove"
+      ]
+    },
+    {
+      "part": 6,
+      "characters": [
+        "narrator",
+        "children"
+      ],
+      "backgrounds": [
+        "storyteller_alcove"
+      ]
+    }
+  ]
+}
